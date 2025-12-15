@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+ul  li {
+  padding-bottom: 15px;
+}
+
+.second li span:first-child,
+.right span:first-child {
+  color: #009688;
+}
+
+.second li span:last-child {
+  padding-left: 10px;
+}
+
+.header span:last-child,
+.second li span:last-child {
+  color: #757575;
+}
+
+.center-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.right span:first-child {
+  font-size: 30px;
+}
